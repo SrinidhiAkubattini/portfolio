@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Internship | Srinidhi Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #000;
+      color: #fff;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Background Video */
+    .video-bg {
+     
+      position: fixed;
+      top: 0;
+      left: 0;
+      min-width: 100%;
+      min-height: 100%;
+      object-fit: cover;
+      z-index: -1;
+     
+    }
+
+     /* Header/Nav */
+    header {
+      background-color: rgba(0, 0, 0, 0.7);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+      z-index: 10;
+    }
+
+    header h1 {
+      color: #38bdf8;
+      font-size: 1.6rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: #38bdf8;
+    }
+
+
+    .internship-container {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 30px;
+      background: transparent;
+        border-radius: 10px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+        backdrop-filter: blur(10px); 
+        position: relative;
+        z-index: 1;
+    
+    }
+    
+    
+
+    .internship-item {
+      margin-bottom: 30px;
+      padding: 20px;
+      background: rgba(12, 6, 6, 0.15);
+      border-left: 6px solid #00bfff;
+      border-radius: 8px;
+    }
+
+
+    .internship-item h2 {
+      margin-top: 0;
+      color: #00bfff;
+    }
+
+    .internship-item p {
+      margin: 6px 0;
+      color: #eaeaea;
+    }
+
+    .internship-item .date-location {
+      font-style: italic;
+      color: #ccc;
+      font-size: 0.95rem;
+    }
+
+    .skills {
+      margin-top: 10px;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #00bfff;
+      color: white;
+      padding: 5px 12px;
+      margin: 5px 5px 0 0;
+      border-radius: 20px;
+      font-size: 0.9rem;
+    }
+
+    .fas {
+      margin-right: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background Video -->
+  <video class="video-bg" autoplay muted loop>
+    <source src="images\background.mp4"  type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <header>
+
+    <h1>Srinidhi Portfolio</h1>
+    <nav>
+      <ul>
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="Project.html">Projects</a></li>
+        <li><a href="Internship.html">Internship</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <div class="internship-container">
+    <div class="internship-item">
+      <h2>INTERN</h2>
+      <p><strong>Company:</strong> Avinya Front Software Technologies Pvt. Ltd</p>
+      <p class="date-location">
+        <i class="fas fa-calendar-alt"></i> April 2025 - Present &nbsp;&nbsp;
+        <i class="fas fa-map-marker-alt"></i> Hyderabad
+      </p>
+      <p><strong>About:</strong> Avinya Front Software Technologies is a premier IT Development, Consulting, and Internship Provider Company.</p>
+      <p><strong>Work Description:</strong> Worked with Python Fullstack, Dot Net, and MySQL.</p>
+      <div class="skills">
+        <span>Python Fullstack</span>
+        <span>MySQL</span>
+        <span>C#</span>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

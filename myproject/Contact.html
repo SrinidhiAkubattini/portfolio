@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact | Portfolio</title>
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    c
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #fff;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Background Video Styling */
+    .video-bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      object-fit: cover;
+      z-index: -1;
+    }
+
+    /* Header/Nav */
+    header {
+      background-color: rgba(0, 0, 0, 0.7);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+      z-index: 10;
+    }
+
+    header h1 {
+      color: #38bdf8;
+      font-size: 1.6rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: #38bdf8;
+    }
+
+    #contact {
+      background-color: rgba(0, 0, 0, 0.6); /* dark overlay for readability */
+      padding: 80px 20px;
+      text-align: center;
+      min-height: 100vh;
+    }
+
+    .contact-container {
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .contact-container h2 {
+      font-size: 2.5rem;
+      color: #38bdf8;
+      margin-bottom: 10px;
+    }
+
+    .contact-container p {
+      font-size: 1.1rem;
+      color: #ddd;
+      margin: 10px 0;
+    }
+
+    .contact-info p {
+      margin: 12px 0;
+      font-size: 1rem;
+      color: #f0f0f0;
+    }
+
+    .contact-info i {
+      color: #38bdf8;
+      margin-right: 10px;
+    }
+
+    .contact-info a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+
+    .social-icons {
+      margin-top: 25px;
+    }
+
+    .social-icons a {
+      font-size: 1.8rem;
+      margin: 0 10px;
+      color: #ccc;
+      transition: color 0.3s ease;
+    }
+
+    .social-icons a:hover {
+      color: #38bdf8;
+    }
+
+    /* Footer */
+    footer {
+      background-color: rgba(0, 0, 0, 0.85);
+      color: #ccc;
+      text-align: center;
+      padding: 15px 10px;
+      font-size: 0.95rem;
+    }
+
+    footer a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav ul {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+      }
+
+      .contact-container h2 {
+        font-size: 2rem;
+      }
+
+      .social-icons a {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background Video -->
+  <video class="video-bg" autoplay muted loop>
+    <source src="images\background.mp4"  type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- Header -->
+  <header>
+    <h1>Srinidhi Portfolio</h1>
+    <nav>
+      <ul>
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="Project.html">Projects</a></li>
+        <li><a href ="Internship.html">Internship</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="contact-container">
+      <h2>Contact Me</h2>
+      <p>If you'd like to work together or have any questions, feel free to reach out!</p>
+      
+      <div class="contact-info">
+        <p><i class="fas fa-envelope"></i> Email: <a href="mailto:asrinidhi05@gmail.com">asrinidhi05@gmail.com</a></p>
+        <p><i class="fas fa-phone"></i> Phone: +91 7013986368</p>
+        <p><i class="fas fa-map-marker-alt"></i> Location: Hyderabad, India</p>
+      </div>
+
+      <div class="social-icons">
+        <a href="https://www.linkedin.com/in/srinidhi-akubattini-556aa5269" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://twitter.com/yourhandle" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.instagram.com/sre_nidhi_" target="_blank"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 <strong>Srinidhi Akubattini</strong> | Built with using HTML & CSS | <a href="contact">Back to Top</a>
+  </footer>
+
+</body>
+</html>

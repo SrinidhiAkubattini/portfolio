@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Home | Your Name</title>
+
+  <style>
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      font-family: 'Segoe UI', sans-serif;
+      height: 100%;
+    }
+
+    .header {
+      background-color:transparent;
+      color: #fff;
+      padding: 15px 0;
+      position: relative;
+      z-index: 2;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 0 20px;
+    }
+
+    .logo {
+      float: left;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .nav {
+      float: right;
+    }
+
+    .nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 500;
+    }
+
+    .nav a:hover {
+      color: #00bcd4;
+    }
+
+    .clearfix::after {
+      content: "";
+      display: table;
+      clear: both;
+    }
+
+    /* Background video */
+    .video-bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      min-width: 100%;
+      min-height: 100%;
+      object-fit: cover;
+      z-index: -1;
+     
+    }
+
+    .hero {
+      position: relative;
+      color: white;
+      padding: 120px 0;
+      text-align: center;
+      z-index: 1;
+    }
+
+    .hero h2 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    .hero h2 span {
+      color: #ffe082;
+    }
+
+    .hero h3 {
+      font-weight: normal;
+      font-size: 24px;
+    }
+
+    .hero p {
+      margin: 20px 0;
+      font-size: 18px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .btn {
+      background: #fff;
+      color: #2196f3;
+      padding: 12px 24px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      display: inline-block;
+      margin-top: 20px;
+    }
+
+    .btn:hover {
+      background: #ffe082;
+      color: #000;
+    }
+
+    @media (max-width: 768px) {
+      .hero h2 {
+        font-size: 32px;
+      }
+
+      .hero h3 {
+        font-size: 18px;
+      }
+
+      .logo, .nav {
+        float: none;
+        text-align: center;
+        display: block;
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background Video -->
+  <video class="video-bg" autoplay loop muted playsinline>
+    <source src="images/background.mp4"  type="video/webm">
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container clearfix">
+      <h1 class="logo"><a href="index.html">Srinidhi</a></h1>
+      <nav class="nav">
+        <a href="Home.html">Home</a>
+        <a href="About.html">About</a>
+        <a href="Project.html">Projects</a>
+         <a href="Internship.html">Internship</a>
+        <a href="contact.html">Contact</a>
+       
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container">
+      <h2>Hello, I'm <span>SRINIDHI</span></h2>
+      <h3>Computer Science Engineer</h3>
+      <p>Bachelor of Technology (B.tech)</p>
+      <p>Kamala Institute of Technology & science (KITS),Singapur,Telangana.<a href="https://www.targetadmission.com/img/colleges/newc/6216-85876.jpg">KITS</a></p>
+      <a href="Project.html" class="btn">View My Work</a>
+    </div>
+  </section>
+
+</body>
+</html>
